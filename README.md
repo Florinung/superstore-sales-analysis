@@ -1,5 +1,9 @@
 # Superstore Sales & Profit Analysis
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://florinu-superstore.streamlit.app/)
+
+**Live dashboard:** https://florinu-superstore.streamlit.app/
+
 ## Project Overview
 Exploratory Data Analysis and an interactive **Streamlit dashboard** for a global retail Superstore dataset containing over 51,000 transactions across multiple markets, regions, product categories, and customer segments.
 
