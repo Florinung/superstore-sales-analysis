@@ -4,6 +4,9 @@
 
 **Live dashboard:** https://florinu-superstore.streamlit.app/
 
+## Dashboard Preview
+![Superstore dashboard preview](Preview.png)
+
 ## Project Overview
 Exploratory Data Analysis and an interactive **Streamlit dashboard** for a global retail Superstore dataset containing over 51,000 transactions across multiple markets, regions, product categories, and customer segments.
 
@@ -40,6 +43,7 @@ streamlit run app.py
 - Tables sub-category generates negative profit (-8.47% margin)
 - Canada achieves the highest market margin (26.62%) despite lowest sales volume
 - Southeast Asia underperforms with only 2.02% margin despite high sales volume
+- Central is the top-performing region, leading in both sales (2.82M) and profit (311K)
 - Higher discounts are associated with lower profit: beyond roughly 25% discount, the average order becomes unprofitable
 
 ## Dataset
