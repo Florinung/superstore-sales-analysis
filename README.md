@@ -1,7 +1,20 @@
 # Superstore Sales & Profit Analysis
 
 ## Project Overview
-Exploratory Data Analysis of a global retail Superstore dataset containing over 51,000 transactions across multiple markets, regions, product categories, and customer segments.
+Exploratory Data Analysis and an interactive **Streamlit dashboard** for a global retail Superstore dataset containing over 51,000 transactions across multiple markets, regions, product categories, and customer segments.
+
+## Interactive Dashboard
+An interactive dashboard built with Streamlit lets you filter the data by year, market, region and category, and explore sales, profit and profit margin across every dimension in real time.
+
+- `app.py` — dashboard layout, filters and KPIs
+- `charts.py` — all chart functions
+- `Superstore Sales analysis.ipynb` — original exploratory analysis (Jupyter)
+
+### Run it locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
 
 ## Objectives
 - Analyze sales performance and profitability across categories, markets, and regions
@@ -14,7 +27,7 @@ Exploratory Data Analysis of a global retail Superstore dataset containing over 
 - Python
 - Pandas
 - Matplotlib
-- Seaborn
+- Streamlit
 - Jupyter Notebook
 
 ## Key Findings
@@ -23,6 +36,7 @@ Exploratory Data Analysis of a global retail Superstore dataset containing over 
 - Tables sub-category generates negative profit (-8.47% margin)
 - Canada achieves the highest market margin (26.62%) despite lowest sales volume
 - Southeast Asia underperforms with only 2.02% margin despite high sales volume
+- Higher discounts are associated with lower profit: beyond roughly 25% discount, the average order becomes unprofitable
 
 ## Dataset
 Global Superstore retail dataset with 51,290 records and 21 features including order details, customer segments, product categories, and financial metrics.
